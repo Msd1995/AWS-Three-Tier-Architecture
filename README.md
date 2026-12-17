@@ -83,3 +83,35 @@ VPC, networking, security configuration, database setup, and private EC2 Session
 Sanjay Deshmukh
 
 GitHub: [Msd1995](https://github.com/Msd1995)
+
+
+## Project Screenshots
+
+### VPC
+![VPC](Screenshots/vpc.png)
+
+### Subnets
+![Subnets](Screenshots/subnets.png)
+
+### Route Tables
+![Route Tables](Screenshots/route-tables.png)
+
+### Internet Gateway
+![Internet Gateway](Screenshots/internet-gateway.png)
+
+### NAT Gateway
+![NAT Gateway](Screenshots/nat-gateway.png)
+
+### Security Groups
+![Web Security Groups](Screenshots/Web%20security-groups.png)
+
+![App Security Groups](Screenshots/App%20security-groups.png)
+
+### EC2 Instance
+![EC2](Screenshots/ec2-instance.png)
+
+### Aurora Database
+![Aurora](Screenshots/aurora-database.png)
+
+### SSM Session Manager
+![SSM](Screenshots/ssm-session-manager.png)
