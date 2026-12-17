@@ -88,30 +88,31 @@ GitHub: [Msd1995](https://github.com/Msd1995)
 ## Project Screenshots
 
 ### VPC
-![VPC](Screenshots/vpc.png)
+![VPC](vpc.png)
 
 ### Subnets
-![Subnets](Screenshots/subnets.png)
+![Subnets](subnets.png)
 
 ### Route Tables
-![Route Tables](Screenshots/route-tables.png)
+![Route Tables](route-tables.png)
 
 ### Internet Gateway
-![Internet Gateway](Screenshots/internet-gateway.png)
+![Internet Gateway](internet-gateway.png)
 
 ### NAT Gateway
-![NAT Gateway](Screenshots/nat-gateway.png)
+![NAT Gateway](nat-gateway.png)
 
-### Security Groups
-![Web Security Groups](Screenshots/Web%20security-groups.png)
+### Web Security Groups
+![Web Security Groups](Web%20security-groups.png)
 
-![App Security Groups](Screenshots/App%20security-groups.png)
+### App Security Groups
+![App Security Groups](App%20security-groups.png)
 
 ### EC2 Instance
-![EC2](Screenshots/ec2-instance.png)
+![EC2 Instance](ec2-instance.png)
 
 ### Aurora Database
-![Aurora](Screenshots/aurora-database.png)
+![Aurora Database](aurora-database.png)
 
 ### SSM Session Manager
-![SSM](Screenshots/ssm-session-manager.png)
+![SSM Session Manager](ssm-session-manager.png)
